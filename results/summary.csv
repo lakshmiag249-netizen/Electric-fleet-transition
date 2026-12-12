@@ -1,0 +1,5 @@
+Strategy,EV buses bought,Final EV share %,NPV cost $M,CO2 kt,CO2 saved vs diesel %,Risk index
+Lowest cost,151,75.5,77.1,168.9,7.9,2.44
+Lowest CO2,200,100.0,96.2,126.0,31.3,11.11
+Lowest risk,60,30.0,79.7,175.7,4.2,0.37
+Balanced (recommended),190,95.0,81.7,153.2,16.4,4.27
